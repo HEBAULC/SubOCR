@@ -1,0 +1,72 @@
+[
+  {
+    "metadataOutputVersion" : "3.0",
+    "storagePrecision" : "Float16",
+    "outputSchema" : [
+      {
+        "hasShapeFlexibility" : "0",
+        "isOptional" : "0",
+        "dataType" : "Float16",
+        "formattedType" : "MultiArray (Float16 1 × 1 × 768 × 960)",
+        "shortDescription" : "",
+        "shape" : "[1, 1, 768, 960]",
+        "name" : "preds",
+        "type" : "MultiArray"
+      }
+    ],
+    "modelParameters" : [
+
+    ],
+    "specificationVersion" : 8,
+    "mlProgramOperationTypeHistogram" : {
+      "Ios16.sigmoid" : 1,
+      "Ios17.convTranspose" : 2,
+      "Ios17.cast" : 1,
+      "Ios17.conv" : 72,
+      "Ios17.mul" : 57,
+      "Ios16.relu6" : 28,
+      "Ios17.add" : 41,
+      "Ios16.reduceMean" : 8,
+      "Ios16.relu" : 22,
+      "UpsampleNearestNeighbor" : 6,
+      "Ios17.concat" : 1
+    },
+    "computePrecision" : "Mixed (Float16, Float32, Int32)",
+    "isUpdatable" : "0",
+    "stateSchema" : [
+
+    ],
+    "availability" : {
+      "macOS" : "14.0",
+      "tvOS" : "17.0",
+      "visionOS" : "1.0",
+      "watchOS" : "10.0",
+      "iOS" : "17.0",
+      "macCatalyst" : "17.0"
+    },
+    "modelType" : {
+      "name" : "MLModelType_mlProgram"
+    },
+    "userDefinedMetadata" : {
+      "com.github.apple.coremltools.source_dialect" : "TorchScript",
+      "com.github.apple.coremltools.version" : "8.0",
+      "com.github.apple.coremltools.source" : "torch==2.5.1"
+    },
+    "inputSchema" : [
+      {
+        "height" : "768",
+        "colorspace" : "BGR",
+        "isOptional" : "0",
+        "width" : "960",
+        "isColor" : "1",
+        "formattedType" : "Image (Color 960 × 768)",
+        "hasSizeFlexibility" : "0",
+        "type" : "Image",
+        "shortDescription" : "",
+        "name" : "image"
+      }
+    ],
+    "generatedClassName" : "det_v3_960",
+    "method" : "predict"
+  }
+]

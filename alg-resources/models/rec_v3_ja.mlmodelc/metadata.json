@@ -1,0 +1,80 @@
+[
+  {
+    "metadataOutputVersion" : "3.0",
+    "storagePrecision" : "Float16",
+    "outputSchema" : [
+      {
+        "hasShapeFlexibility" : "0",
+        "isOptional" : "0",
+        "dataType" : "Int32",
+        "formattedType" : "MultiArray (Int32 1 × 120)",
+        "shortDescription" : "",
+        "shape" : "[1, 120]",
+        "name" : "preds",
+        "type" : "MultiArray"
+      }
+    ],
+    "modelParameters" : [
+
+    ],
+    "specificationVersion" : 8,
+    "mlProgramOperationTypeHistogram" : {
+      "Ios16.silu" : 7,
+      "Ios17.mul" : 61,
+      "Ios17.squeeze" : 1,
+      "Ios17.linear" : 9,
+      "Ios17.transpose" : 7,
+      "Ios17.reduceArgmax" : 1,
+      "Ios17.matmul" : 4,
+      "Ios17.conv" : 36,
+      "Ios17.concat" : 1,
+      "Ios17.add" : 31,
+      "Ios16.reduceMean" : 2,
+      "Ios17.sliceByIndex" : 6,
+      "Ios16.relu" : 2,
+      "Ios16.avgPool" : 1,
+      "Ios16.softmax" : 3,
+      "Ios16.relu6" : 29,
+      "Ios17.reshape" : 6,
+      "Ios17.layerNorm" : 5,
+      "Ios17.cast" : 1
+    },
+    "computePrecision" : "Mixed (Float16, Float32, Int32)",
+    "isUpdatable" : "0",
+    "stateSchema" : [
+
+    ],
+    "availability" : {
+      "macOS" : "14.0",
+      "tvOS" : "17.0",
+      "visionOS" : "1.0",
+      "watchOS" : "10.0",
+      "iOS" : "17.0",
+      "macCatalyst" : "17.0"
+    },
+    "modelType" : {
+      "name" : "MLModelType_mlProgram"
+    },
+    "userDefinedMetadata" : {
+      "com.github.apple.coremltools.version" : "8.0",
+      "com.github.apple.coremltools.source" : "torch==2.5.1",
+      "com.github.apple.coremltools.source_dialect" : "TorchScript"
+    },
+    "inputSchema" : [
+      {
+        "height" : "48",
+        "colorspace" : "BGR",
+        "isOptional" : "0",
+        "width" : "960",
+        "isColor" : "1",
+        "formattedType" : "Image (Color 960 × 48)",
+        "hasSizeFlexibility" : "0",
+        "type" : "Image",
+        "shortDescription" : "",
+        "name" : "image"
+      }
+    ],
+    "generatedClassName" : "rec_v3_ja",
+    "method" : "predict"
+  }
+]

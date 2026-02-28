@@ -1,0 +1,11 @@
+# SubOCR Dependencies
+# Python 3 only (macOS)
+
+# No external pip packages required
+# SubOCR uses ctypes to interface with the pre-compiled dylib
+# All dependencies are bundled in libsubocr_full.dylib
+#
+# System Requirements:
+# - macOS
+# - Python 3.7+
+# - Apple Silicon Mac (M1/M2/M3/M4) or Intel Mac with Apple Neural Engine
